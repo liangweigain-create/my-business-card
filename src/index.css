@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* 自定义你的企业级设计 Token */
+  
+  /* 扩展颜色系统 */
+  --color-brand-primary: oklch(0.5 0.2 250); /* 使用现代 OKLCH 颜色空间 */
+  --color-brand-secondary: oklch(0.65 0.15 250);
+
+  /* 扩展字体堆栈 */
+  --font-display: "Inter", "system-ui", sans-serif;
+  
+  /* 定义动画 */
+  --animate-fade-in: fade-in 0.5s ease-out;
+  
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+/* 最佳实践：
+  不要在这里写大量的 @apply。
+  Utility-first 的核心是直接在 HTML 中使用类名。
+  仅在重置样式或极少数复用组件中使用 CSS。
+*/
